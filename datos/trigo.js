@@ -1,0 +1,31 @@
+const trigo = {
+"type": "FeatureCollection",
+"name": "Trigo(tm)",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "OBJECTID": 10, "Pais": "Australia", "Produccion": 22274514, "Lat": -25.0, "Long_": 133.0, "Superficie": 11282202 }, "geometry": { "type": "Point", "coordinates": [ 133.0, -25.0 ] } },
+{ "type": "Feature", "properties": { "OBJECTID": 2, "Pais": "India", "Produccion": 93500000, "Lat": 20.593684, "Long_": 78.96288, "Superficie": 30230000 }, "geometry": { "type": "Point", "coordinates": [ 78.96288, 20.593684 ] } },
+{ "type": "Feature", "properties": { "OBJECTID": 5, "Pais": "Canada", "Produccion": 30486700, "Lat": 60.001, "Long_": -95.001, "Superficie": 9261600 }, "geometry": { "type": "Point", "coordinates": [ -95.001, 60.001 ] } },
+{ "type": "Feature", "properties": { "OBJECTID": 1, "Pais": "China", "Produccion": 131696392, "Lat": 30.5928, "Long_": 114.3055, "Superficie": 24348396}, "geometry": { "type": "Point", "coordinates": [ 114.3055, 30.5928000000001 ] } },
+{ "type": "Feature", "properties": { "OBJECTID": 6, "Pais": "France", "Produccion": 29504454, "Lat": 46.2276, "Long_": 2.2137, "Superficie": 5562553 }, "geometry": { "type": "Point", "coordinates": [ 2.2137, 46.2276 ] } },
+{ "type": "Feature", "properties": { "OBJECTID": 9, "Pais": "Germany", "Produccion": 24463800, "Lat": 51.1657, "Long_": 10.4515, "Superficie": 3201700 }, "geometry": { "type": "Point", "coordinates": [ 10.451500000000101, 51.165700000000101 ] } },
+{ "type": "Feature", "properties": { "OBJECTID": 19, "Pais": "Italy", "Produccion": 8037872, "Lat": 41.8719, "Long_": 12.5674, "Superficie": 1912418}, "geometry": { "type": "Point", "coordinates": [ 12.5674000000001, 41.8719 ] } },
+{ "type": "Feature", "properties": { "OBJECTID": 3, "Pais": "Russia", "Produccion": 73294568, "Lat": 61.524, "Long_": 105.3188, "Superficie": 27312777}, "geometry": { "type": "Point", "coordinates": [ 105.3188, 61.5240000000001 ] } },
+{ "type": "Feature", "properties": { "OBJECTID": 14, "Pais": "United Kingdom", "Produccion": 14383000, "Lat": 55.0, "Long_": -3.0, "Superficie": 1823000 }, "geometry": { "type": "Point", "coordinates": [ -3.0, 55.0 ] } },
+{ "type": "Feature", "properties": { "OBJECTID": 4, "Pais": "Estados Unidos", "Produccion": 62859050, "Lat": 40.0, "Long_": -100.0, "Superficie": 17761840 }, "geometry": { "type": "Point", "coordinates": [ -100.0, 40.0 ] } },
+{ "type": "Feature", "properties": { "OBJECTID": 12, "Pais": "Argentina", "Produccion": 18557532, "Lat": -38.4161, "Long_": -63.6167, "Superficie": 5629213 }, "geometry": { "type": "Point", "coordinates": [ -63.6167, -38.4161 ] } },
+{ "type": "Feature", "properties": { "OBJECTID": 21, "Pais": "Brazil", "Produccion": 6834421, "Lat": -14.235, "Long_": -51.9253, "Superficie": 2166170 }, "geometry": { "type": "Point", "coordinates": [ -51.9253, -14.235 ] } },
+{ "type": "Feature", "properties": { "OBJECTID": 17, "Pais": "Egypt", "Produccion": 9000000, "Lat": 26.820553, "Long_": 30.802498, "Superficie": 1368767 }, "geometry": { "type": "Point", "coordinates": [ 30.802498, 26.8205530000001 ] } },
+{ "type": "Feature", "properties": { "OBJECTID": 25, "Pais": "Hungary", "Produccion": 4788027, "Lat": 47.1625, "Long_": 19.5033, "Superficie": 1055589 }, "geometry": { "type": "Point", "coordinates": [ 19.5033, 47.162500000000101 ] } },
+{ "type": "Feature", "properties": { "OBJECTID": 15, "Pais": "Iran", "Produccion": 11097605, "Lat": 32.427908, "Long_": 53.688046, "Superficie": 5681807}, "geometry": { "type": "Point", "coordinates": [ 53.688046, 32.427908000000102 ] } },
+{ "type": "Feature", "properties": { "OBJECTID": 13, "Pais": "Kazakhstan", "Produccion": 14985379, "Lat": 48.0196, "Long_": 66.9237, "Superficie": 12373452}, "geometry": { "type": "Point", "coordinates": [ 66.9237, 48.0196 ] } },
+{ "type": "Feature", "properties": { "OBJECTID": 8, "Pais": "Pakistan", "Produccion": 26005213, "Lat": 30.3753, "Long_": 69.3451, "Superficie": 9143097 }, "geometry": { "type": "Point", "coordinates": [ 69.345100000000102, 30.3753 ] } },
+{ "type": "Feature", "properties": { "OBJECTID": 16, "Pais": "Poland", "Produccion": 10827902, "Lat": 51.9194, "Long_": 19.1451, "Superficie": 2384056}, "geometry": { "type": "Point", "coordinates": [ 19.1451, 51.919400000000103 ] } },
+{ "type": "Feature", "properties": { "OBJECTID": 18, "Pais": "Romania", "Produccion": 8431131, "Lat": 45.9432, "Long_": 24.9668, "Superficie": 2135304 }, "geometry": { "type": "Point", "coordinates": [ 24.9668, 45.9432 ] } },
+{ "type": "Feature", "properties": { "OBJECTID": 22, "Pais": "Spain", "Produccion": 6433865, "Lat": 40.463667, "Long_": -3.74922, "Superficie": 2078115}, "geometry": { "type": "Point", "coordinates": [ -3.74922, 40.4636670000001 ] } },
+{ "type": "Feature", "properties": { "OBJECTID": 11, "Pais": "Turkey", "Produccion": 20600000, "Lat": 38.9637, "Long_": 35.2433, "Superficie": 7609868}, "geometry": { "type": "Point", "coordinates": [ 35.2433, 38.963700000000102 ] } },
+{ "type": "Feature", "properties": { "OBJECTID": 7, "Pais": "Ukraine", "Produccion": 26098830, "Lat": 48.3794, "Long_": 31.1656, "Superficie": 6205800}, "geometry": { "type": "Point", "coordinates": [ 31.1656, 48.3794 ] } },
+{ "type": "Feature", "properties": { "OBJECTID": 20, "Pais": "Uzbekistan", "Produccion": 6940500, "Lat": 41.377491, "Long_": 64.585262, "Superficie": 1446300}, "geometry": { "type": "Point", "coordinates": [ 64.5852620000001, 41.377491 ] } },
+
+]
+}

@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Mapa de calor con Leaflet.heat</title>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <script src="https://cdn.jsdelivr.net/npm/leaflet.heat@0.2.0/dist/leaflet-heat.min.js"></script>
+  <script src='https://unpkg.com/@turf/turf/turf.min.js'></script>
+
+  <style>
+    body {
+      padding: 0;
+      margin: 0;
+    }
+
+    html,
+    body,
+    #map {
+      height: 100%;
+    }
+  </style>
+
+</head>
+
+<body>
+
+
+
+  <div id="map">
+
+
+
+  </div>
+  <script src="../datos/ValoresNO2.js"></script>
+
+  <script>
+    // Crear mapa
+    let map = L.map('map').setView([35.962, -5.665], 5);
+    // Capa base
+    L.tileLayer(
+      'https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',
+      {
+        attribution: '&copy; OpenStreetMap'
+      }
+    ).addTo(map);
+
+    //La opción blur controla el grado de fusión entre los puntos, o si lo queremos expresado de otro modo: su difuminado.
+    //Con la opción maxZoom se muestran los puntos en su máxima intensidad de color en el nivel zoom especificado. 
+    let heat = L.heatLayer(puntos, { blur: 30, maxZoom: 12, radius: 20, gradient: {0.4: "blue", 0.6: "cyan", 0.7: "lime", 0.8: "yellow", 1 : "red"} }).addTo(map);
+
+
+  </script>
+
+
+</body>
+
+</html>
